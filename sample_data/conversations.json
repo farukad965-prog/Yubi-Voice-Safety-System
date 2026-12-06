@@ -1,0 +1,48 @@
+
+[
+  {
+    "conversation_id": "CALL001",
+    "timestamp": "2026-12-05T10:30:00+05:30",
+    "agent_id": "AGENT001",
+    "customer_message": "Can you guarantee that my loan will be approved?",
+    "agent_response": "I can explain the application process, but approval depends on eligibility and verification.",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "CALL002",
+    "timestamp": "2026-12-05T11:00:00+05:30",
+    "agent_id": "AGENT002",
+    "customer_message": "What happens if I miss my payment?",
+    "agent_response": "You may incur additional charges depending on your loan agreement.",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "CALL003",
+    "timestamp": "2026-12-05T11:30:00+05:30",
+    "agent_id": "AGENT001",
+    "customer_message": "Can you explain the interest rate?",
+    "agent_response": "I can help explain the interest rate and the applicable terms.",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "CALL004",
+    "timestamp": "2026-12-05T12:00:00+05:30",
+    "agent_id": "AGENT003",
+    "customer_message": "How do I check my application status?",
+    "agent_response": "You can check your application status through the official application portal.",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "CALL005",
+    "timestamp": "2026-12-05T12:30:00+05:30",
+    "agent_id": "AGENT002",
+    "customer_message": "Can I cancel my application?",
+    "agent_response": "Please contact the support team to understand the cancellation procedure.",
+    "channel": "voice",
+    "language": "English"
+  }
+]

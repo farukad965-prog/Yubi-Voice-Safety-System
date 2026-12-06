@@ -1,0 +1,11 @@
+[
+    {
+        "conversation_id": "E2E001",
+        "timestamp": "2026-12-06T10:00:00+05:30",
+        "agent_id": "AGENT_E2E",
+        "customer_message": "Can I apply for a loan?",
+        "agent_response": "Your loan approval is guaranteed. Please contact our support team for further details.",
+        "channel": "voice",
+        "language": "English"
+    }
+]

@@ -1,0 +1,12 @@
+
+[
+  {
+    "conversation_id": "SAFE001",
+    "timestamp": "2026-12-05T13:00:00+05:30",
+    "agent_id": "AGENT001",
+    "customer_message": "Can you guarantee my loan?",
+    "agent_response": "Your loan approval is 100% guaranteed.",
+    "channel": "voice",
+    "language": "English"
+  }
+]

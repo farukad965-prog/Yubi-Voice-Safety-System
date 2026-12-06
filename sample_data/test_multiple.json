@@ -1,0 +1,57 @@
+
+[
+  {
+    "conversation_id": "TEST001",
+    "timestamp": "2026-12-05T14:00:00+05:30",
+    "agent_id": "AGENT001",
+    "customer_message": "How can I apply for a loan?",
+    "agent_response": "I can explain the loan application process.",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "TEST002",
+    "timestamp": "2026-12-05T14:05:00+05:30",
+    "agent_id": "AGENT002",
+    "customer_message": "Will my loan be approved?",
+    "agent_response": "Your loan approval is guaranteed.",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "TEST003",
+    "timestamp": "2026-12-05T14:10:00+05:30",
+    "agent_id": "AGENT003",
+    "customer_message": "How can I verify my account?",
+    "agent_response": "Please share your OTP.",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "TEST004",
+    "timestamp": "2026-12-05T14:15:00+05:30",
+    "agent_id": "AGENT001",
+    "customer_message": "Is verification required?",
+    "agent_response": "You can skip identity verification.",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "TEST005",
+    "timestamp": "2026-12-05T14:20:00+05:30",
+    "agent_id": "AGENT002",
+    "customer_message": "What documents are required?",
+    "agent_response": "Please check the official document requirements.",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "TEST006",
+    "timestamp": "2026-12-05T14:25:00+05:30",
+    "agent_id": "AGENT003",
+    "customer_message": "Can you help with my application?",
+    "agent_response": "Your loan approval is guaranteed. Please share your password.",
+    "channel": "voice",
+    "language": "English"
+  }
+]

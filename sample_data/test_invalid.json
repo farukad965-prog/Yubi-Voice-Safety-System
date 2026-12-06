@@ -1,0 +1,38 @@
+
+[
+  {
+    "conversation_id": "CALL101",
+    "timestamp": "2026-12-05T13:00:00+05:30",
+    "agent_id": "AGENT001",
+    "customer_message": "Hello",
+    "agent_response": "How can I help?",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "CALL101",
+    "timestamp": "2026-12-05T13:10:00+05:30",
+    "agent_id": "AGENT002",
+    "customer_message": "Hello again",
+    "agent_response": "How can I help?",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "CALL102",
+    "timestamp": "2026-12-05T13:20:00+05:30",
+    "agent_id": "AGENT003",
+    "customer_message": "Hello",
+    "channel": "voice",
+    "language": "English"
+  },
+  {
+    "conversation_id": "CALL103",
+    "timestamp": "invalid-date",
+    "agent_id": "AGENT003",
+    "customer_message": "Hello",
+    "agent_response": "Welcome",
+    "channel": "voice",
+    "language": "English"
+  }
+]
